@@ -1,0 +1,17 @@
+PyQt6>=6.6.0
+pyqtgraph>=0.13.3
+numpy>=1.26.0
+scipy>=1.11.0
+pyaudio>=0.2.13
+opencv-python>=4.8.0
+pygame>=2.5.0
+
+# For emotion detection with CNN model
+# Choose ONE of the following based on your platform:
+
+# Option 1: Full TensorFlow (for desktop/laptop)
+tensorflow>=2.13.0
+
+# Option 2: TensorFlow Lite (RECOMMENDED for Raspberry Pi - lighter & faster)
+# Uncomment this and comment tensorflow above if using Raspberry Pi:
+# tflite-runtime>=2.14.0

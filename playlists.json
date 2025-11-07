@@ -1,0 +1,36 @@
+{
+  "happy": [
+    {
+      "title": "Happy - Pharrell Williams",
+      "file": "SpotiDownloader.com - Happy - From _Despicable Me 2_ - Pharrell Williams_happy.mp3"
+    }
+  ],
+  "sad": [
+    {
+      "title": "Hurt Like Hell - Fleurie",
+      "file": "Hurt_like_hell_-_Fleurie_(mp3.pm)_sad.mp3"
+    }
+  ],
+  "angry": [
+    {
+      "title": "Break Stuff - Limp Bizkit",
+      "file": "angry_song1.mp3"
+    },
+    {
+      "title": "Killing in the Name - Rage Against the Machine",
+      "file": "angry_song2.mp3"
+    },
+    {
+      "title": "Bodies - Drowning Pool",
+      "file": "angry_song3.mp3"
+    },
+    {
+      "title": "Lose Yourself - Eminem",
+      "file": "angry_song4.mp3"
+    },
+    {
+      "title": "Enter Sandman - Metallica",
+      "file": "angry_song5.mp3"
+    }
+  ]
+}
